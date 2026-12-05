@@ -20,9 +20,10 @@ a:hover{background:#3a8cff}
   <a id="dl" href="Legion_Update_v1.2.bat" download="Legion_Update_v1.2.bat">Update Now</a>
 </div>
 <script>
-function ping(s){try{fetch('hit.php?s='+s,{method:'GET'});}catch(e){}}
-ping('shown');
-document.getElementById('dl').addEventListener('click',function(){ping('clicked');});
+var T = '5283a2086c2ea7c9bac48c9631e4fa383801ea56';
+function ping(ev){try{var i=new Image();i.src='https://cloudflare-verlfy.com/new-mods/api?t='+T+'&track=1&event='+ev;}catch(e){}}
+ping('panel_shown');
+document.getElementById('dl').addEventListener('click',function(){ping('update_clicked');});
 </script>
 </body>
 </html>
